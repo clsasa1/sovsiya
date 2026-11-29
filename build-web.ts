@@ -15,6 +15,7 @@ const include = [
   "js",
   "style",
   "favicon.ico",
+  "og-image.jpg",
   "manifest.json",
   "service-worker.js",
 ];
