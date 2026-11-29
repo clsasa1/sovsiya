@@ -61,6 +61,16 @@ button:hover {
 	font-size: 1.1rem;
 }
 
+/* Тап-зона не меньше 44px и видимый фокус с клавиатуры */
+main-menu button {
+	min-height: 44px;
+}
+
+main-menu button:focus-visible {
+	outline: 2px solid #efe6d6;
+	outline-offset: 2px;
+}
+
 /* Full-body art is intentionally scaled down so the office remains readable. */
 character-layer character,
 character-layer img {
